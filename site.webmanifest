@@ -1,0 +1,15 @@
+{
+  "name": "Sites Hub",
+  "short_name": "Sites Hub",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "theme_color": "#090719",
+  "background_color": "#05060a",
+  "display": "standalone"
+}
